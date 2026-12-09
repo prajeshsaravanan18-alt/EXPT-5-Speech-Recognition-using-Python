@@ -33,7 +33,7 @@ with sr.AudioFile(audio_file_path) as source:
 
 # OUTPUT: 
 <img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/0948ed09-c18b-45c7-98cd-364dc405e100" />
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/e8e80fca-f430-4dfa-bdcc-198a8cbbb88f" />
+<img width="447" height="108" alt="Screenshot 2026-12-09 122119" src="https://github.com/user-attachments/assets/b31af244-3216-431e-a37a-5f6d0f22a27c" />
 
 
 # RESULT: 
