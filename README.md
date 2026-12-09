@@ -13,7 +13,7 @@ import speech_recognition as sr
 from pydub import AudioSegment
 from pydub.silence import split_on_silence
 
-# Path to your audio file (upload your sakthi.wav to the Colab files section)
+# Path to your audio file (upload your prajesh.wav to the Colab files section)
 audio_file_path = '/content/prajesh.wav'
 r = sr.Recognizer()
 
